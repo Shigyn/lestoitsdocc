@@ -9,20 +9,41 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Cpath d='M3 36 23 12l20 24M3 36h40M23 12v24' fill='none' stroke='%23b34a27' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Rokkitt:wght@500..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="tete"><a class="marque" href="index.html"><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M3 26 23 5l20 21M3 26h40M23 5v21M23 20l-9-5M23 20l9-5" fill="none" stroke="#b34a27" stroke-width="3.4" stroke-linejoin="round"/></svg><span>Les Toits d’Occ<small>Charpente et couverture</small></span></a>
-<nav aria-label="Menu"><a href="charpente.html" aria-current="page">Charpente</a><a href="couverture.html">Couverture</a><a href="entretien.html">Entretien et fuites</a><a href="contact.html">Contact</a></nav>
+<nav aria-label="Menu"><a href="chantiers.html">Chantiers</a><a href="charpente.html" aria-current="page">Charpente</a><a href="couverture.html">Couverture</a><a href="entretien.html">Entretien et fuites</a><a href="contact.html">Contact</a></nav>
 <a class="btn petit" href="contact.html">Devis gratuit</a></header>
 <main>
 <section class="entete"><figure class="ph fond"><img src="photos/fermes-1400.webp" srcset="photos/fermes-720.webp 720w, photos/fermes-1400.webp 1400w" sizes="(max-width:900px) 100vw, 100vw" alt="Toiture en construction, charpente en bois apparente"><span class="ex">Photo d’exemple</span></figure>
 <div class="carton"><h1>Une charpente, ça se calcule avant de se couper.</h1><p>Portée, pente, poids des tuiles : on part de votre maison, pas d’un modèle tout fait.</p></div></section>
 <div class="vague" aria-hidden="true"></div>
-<section class="duo"><figure class="ph "><img src="photos/poutres-1400.webp" srcset="photos/poutres-720.webp 720w, photos/poutres-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw" alt="Poutres en bois massif empilées" loading="lazy"><span class="ex">Photo d’exemple</span></figure>
+<section class="ferme" id="ferme">
+<div class="ferme-tete"><h2>Ce qui tient votre toit</h2><p>Sous les tuiles, il y a une ferme : quelques pièces de bois qui se répartissent tout le poids. Touchez une pièce pour voir à quoi elle sert.</p></div>
+<svg viewBox="0 0 800 400" role="img" aria-label="Schéma d’une ferme de charpente">
+<g fill="none" stroke-width="24" stroke-linecap="butt">
+<g class="piece" data-p="contrefiche"><path d="M400 290 250 190M400 290 550 190"/></g>
+<g class="piece" data-p="poincon"><path d="M400 78V340"/></g>
+<g class="piece" data-p="entrait"><path d="M40 340H760"/></g>
+<g class="piece on" data-p="arbaletrier"><path d="M66 336 400 84 734 336" stroke-linejoin="miter"/></g>
+</g>
+<g class="piece" data-p="panne" fill="none" stroke-width="24"><path d="M386 44h28M271 131h26M503 131h26M156 218h26M618 218h26"/></g>
+<g fill="none" stroke="#b34a27" stroke-width="7" opacity=".55"><path d="M22 306 400 20 778 306"/></g>
+<g fill="#2a1e17"><rect x="52" y="352" width="46" height="48"/><rect x="702" y="352" width="46" height="48"/></g>
+</svg>
+<ul class="pieces">
+<li><button type="button" data-p="arbaletrier" aria-pressed="true"><span>I</span>Les arbalétriers<p>Les deux grandes pièces en pente. Elles portent les pannes, et donc toute la couverture.</p></button></li>
+<li><button type="button" data-p="entrait" aria-pressed="false"><span>II</span>L’entrait<p>La poutre du bas. Elle empêche les murs de s’écarter : on ne la coupe jamais sans renfort.</p></button></li>
+<li><button type="button" data-p="poincon" aria-pressed="false"><span>III</span>Le poinçon<p>La pièce verticale au centre. Elle relie le sommet à l’entrait et soutient le faîtage.</p></button></li>
+<li><button type="button" data-p="contrefiche" aria-pressed="false"><span>IIII</span>Les contrefiches<p>Elles soulagent les arbalétriers au milieu, là où ils ont envie de plier.</p></button></li>
+<li><button type="button" data-p="panne" aria-pressed="false"><span>V</span>Les pannes<p>Elles courent d’une ferme à l’autre et reçoivent les chevrons, puis les liteaux et les tuiles.</p></button></li>
+</ul></section>
+
+<section class="duo"><figure class="ph "><img src="photos/c-neuf1.webp" alt="Charpentes en bois posées sur une maison neuve en brique" width="1100" height="825" loading="lazy"></figure>
 <div><h2>Charpente neuve</h2><p>Maison, garage, agrandissement, abri : on choisit avec vous le type de charpente selon l’usage des combles et le budget.</p>
 <ul><li>charpente traditionnelle, pour garder des combles ouverts</li><li>fermettes, rapides à poser et économiques</li><li>appentis, auvents et carports</li><li>surélévation et extension</li></ul></div></section>
-<section class="duo inv blanc"><figure class="ph haut"><img src="photos/ancienne-1400.webp" srcset="photos/ancienne-720.webp 720w, photos/ancienne-1400.webp 1400w" sizes="(max-width:900px) 100vw, 50vw" alt="Charpente ancienne en bois sombre" loading="lazy"><span class="ex">Photo d’exemple</span></figure>
+<section class="duo inv blanc"><figure class="ph haut"><img src="photos/c-pigdessous.webp" alt="Charpente du pigeonnier vue de dessous, pièces croisées" width="900" height="1200" loading="lazy"></figure>
 <div><h2>Charpente ancienne</h2><p>Une vieille charpente n’est pas forcément une charpente à changer. On sonde les pièces une par une et on garde tout ce qui est sain.</p>
 <ul><li>remplacement d’une pièce abîmée</li><li>renfort d’une poutre qui fléchit</li><li>traitement contre les insectes et l’humidité</li><li>ouverture pour une fenêtre de toit ou un escalier</li></ul></div></section>
 <section class="cas"><h2>Les signes à ne pas laisser traîner</h2><dl>
@@ -34,9 +55,15 @@
 <div><h2>I, II, III, IIII</h2><p>Les charpentiers gravaient ces marques sur le bois pour savoir quelle pièce allait avec quelle autre une fois sur le toit. Si vous avez une maison ancienne, cherchez dans les combles : elles y sont peut-être encore.</p>
 <a class="lien" href="contact.html">Nous montrer votre charpente</a></div></section>
 <section class="appel"><div><h2>On vient voir votre toit ?</h2><p>Dites-nous où vous êtes et ce qui se passe là-haut. On se déplace, on regarde, et le devis est gratuit.</p></div><a class="btn clair" href="contact.html">Demander un devis</a></section>
+<script>
+(function(){var f=document.getElementById('ferme'),b=f.querySelectorAll('button'),p=f.querySelectorAll('.piece');
+function montre(k){b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.p===k)});p.forEach(function(x){x.classList.toggle('on',x.dataset.p===k)})}
+b.forEach(function(x){x.addEventListener('click',function(){montre(x.dataset.p)})});
+p.forEach(function(x){x.style.cursor='pointer';x.addEventListener('click',function(){montre(x.dataset.p)})});})();
+</script>
 </main>
 <footer class="pied"><div><strong>Les Toits d’Occ</strong><br>Charpentier couvreur<br>Tarn-et-Garonne (82) et départements limitrophes</div>
-<div><a href="charpente.html">Charpente</a><br><a href="couverture.html">Couverture</a><br><a href="entretien.html">Entretien et fuites</a><br><a href="contact.html">Devis gratuit</a></div>
-<p class="note">Aperçu de site. Votre logo, votre numéro et vos photos de chantier prendront leur place.</p></footer>
+<div><a href="chantiers.html">Nos chantiers</a><br><a href="charpente.html">Charpente</a><br><a href="couverture.html">Couverture</a><br><a href="entretien.html">Entretien et fuites</a><br><a href="contact.html">Devis gratuit</a></div>
+<p class="note">Aperçu de site. Votre logo et votre numéro prendront leur place, et les dernières photos d’exemple laisseront la leur à vos chantiers.</p></footer>
 </body>
 </html>

@@ -130,3 +130,57 @@ form .btn{justify-self:start}
 }
 @media (max-width:480px){.marque small{display:none}.marque{font-size:1.2rem}.tete .btn{padding:.55rem .8rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* l'accueil : le toit du pigeonnier se monte tout seul */
+.monte{padding:0;display:grid;grid-template-columns:1.1fr 1fr;background:var(--ciel);min-height:calc(100vh - 70px)}
+.monte-txt{align-self:center;padding:clamp(2rem,5vw,4.5rem)}
+.monte-txt>p{font-size:1.18rem;margin-top:1.3rem;color:var(--gris);max-width:32rem}
+.monte-img{display:grid;grid-template-rows:1fr auto auto;background:var(--blanc)}
+.pile{position:relative;min-height:420px;overflow:hidden}
+.pile img{position:absolute;inset:0;object-position:50% 8%;opacity:0;transition:opacity .7s}
+.pile img.on{opacity:1}
+.etapes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.etapes button{all:unset;box-sizing:border-box;width:100%;text-align:center;padding:.8rem .2rem .55rem;font:700 1.12rem Rokkitt,serif;cursor:pointer;border-top:5px solid var(--ciel);color:var(--gris)}
+.etapes button:hover{color:var(--chene)}
+.etapes button[aria-pressed=true]{border-color:var(--tuile);color:var(--tuile)}
+.etapes button:focus-visible{outline:3px solid var(--tuile);outline-offset:-3px}
+.dit{padding:0 1rem 1rem;text-align:center;color:var(--gris);min-height:2.6rem}
+
+.metiers{padding-bottom:clamp(2rem,4vw,3.5rem)}
+.avap-tete{display:flex;justify-content:space-between;align-items:end;gap:1.5rem 3rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.avap-tete h2{margin:0;max-width:16em}
+.avap-tete p{max-width:30rem;color:var(--gris)}
+.paire{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1rem}
+.paire .ph{aspect-ratio:4/3}
+.paire span{font:700 1.35rem Rokkitt,serif}
+.paire span:last-child{color:var(--tuile)}
+
+.suite{background:var(--blanc)}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem)}
+.trois .ph{aspect-ratio:4/3;margin-bottom:1.1rem}
+.trois p{color:var(--gris)}
+
+.ch-tete{padding-bottom:0}
+.ch-tete p{font-size:1.18rem;margin-top:1.1rem;color:var(--gris)}
+.ch{padding-block:clamp(2.2rem,5vw,4rem)}
+.ch+.appel{margin-top:2rem}
+.ch-txt{display:flex;flex-wrap:wrap;gap:.4rem 3rem;align-items:baseline;justify-content:space-between;margin-bottom:1.4rem}
+.ch-txt h2{margin:0}
+.ch-txt p{color:var(--gris);max-width:36rem}
+.rang{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.5rem,1vw,.9rem)}
+.rang.deux{grid-template-columns:1fr 1fr}
+.rang.cinq{grid-template-columns:repeat(5,1fr)}
+.rang .ph{aspect-ratio:4/3}
+.rang .p{aspect-ratio:3/4}
+.rang .l{aspect-ratio:2/1}
+
+@media (max-width:900px){
+ .monte{grid-template-columns:1fr;min-height:0}
+ .pile{aspect-ratio:4/5;min-height:0}
+ .monte-txt{padding-bottom:2rem}
+ .etapes button{font-size:1rem}
+ .trois,.rang,.rang.deux{grid-template-columns:1fr}
+ .rang.cinq{grid-template-columns:repeat(5,68vw);overflow-x:auto;scroll-snap-type:x mandatory}
+ .rang.cinq .ph{scroll-snap-align:start}
+}
+@media (max-width:480px){.etapes button{font-size:.9rem}}
